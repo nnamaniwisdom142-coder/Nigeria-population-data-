@@ -1,0 +1,6 @@
+ pandas
+ numpy
+ plotly.express
+ joblib
+ streamlit
+sci-kit sklearn
